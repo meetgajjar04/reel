@@ -64,7 +64,3 @@ Press **`Esc`** to exit fullscreen.
 > at native screen resolution (240 × 90 cells on a 1920 × 1080 display).
 
 ---
-
-<p align="center">
-  <i>Every pixel tells a story, one character at a time.</i>
-</p>
